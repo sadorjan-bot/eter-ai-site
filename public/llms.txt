@@ -1,0 +1,17 @@
+# eter.ai
+
+> eter.ai construit la mémoire de l'entreprise pour les donneurs d'ordre et les sous-traitants de la fibre et des télécoms : plusieurs agents IA rassemblent et trient les informations déjà transmises, puis l'équipe interroge un seul agent dans Microsoft Teams pour les retrouver. Sources : les mails, les comptes rendus de réunion, les documents d'études, les livrables, les documents de chantier et les messages. Basé à Chambéry, au service des entreprises de toute la France.
+
+Première étape pour tous les clients : un audit de la façon dont le donneur d'ordre transmet ses informations. Le client décide de ce qui entre dans l'outil et de ce qui n'y entre pas. Les agents ne remplacent pas la vérification humaine sur les points sensibles.
+
+## Pages principales
+
+- [La mémoire de l'entreprise](https://www.eter-sa.com/memoire-entreprise) : le concept, à quoi elle sert, les quatre mémoires
+- [Donneurs d'ordre](https://www.eter-sa.com/donneurs-ordre) : changement de sous-traitant, erreurs répétées, surcoûts, démarrage d'un marché
+- [Sous-traitants](https://www.eter-sa.com/sous-traitants) : retrouver les consignes déjà données par l'opérateur
+- [La méthode](https://www.eter-sa.com/audit-transmission) : de l'audit de la transmission à une mémoire vérifiée
+- [Les outils](https://www.eter-sa.com/outils) : les agents IA qui rassemblent et trient les informations, et l'agent dans Microsoft Teams
+- [Questions fréquentes](https://www.eter-sa.com/questions-frequentes) : toutes les questions-réponses
+- [Simulateur](https://www.eter-sa.com/simulateur) : estimer le temps perdu et la valeur du temps récupéré, avec ses propres chiffres
+- [À propos](https://www.eter-sa.com/a-propos) : 13 ans dans les infrastructures télécoms, certifié PRINCE2 Foundation
+- [Contact](https://www.eter-sa.com/contact) : formulaire

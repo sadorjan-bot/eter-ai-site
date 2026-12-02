@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulateur : le temps perdu à chercher et à réexpliquer | eter.ai</title>
+<meta name="description" content="Estimez avec vos propres chiffres le temps que vos équipes perdent à chercher ou à réexpliquer des informations, et ce que vaut le temps récupéré. Calcul fait dans votre navigateur.">
+<link rel="canonical" href="https://www.eter-sa.com/simulateur">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="eter.ai">
+<meta property="og:title" content="Simulateur : le temps perdu à chercher et à réexpliquer | eter.ai">
+<meta property="og:description" content="Estimez avec vos propres chiffres le temps que vos équipes perdent à chercher ou à réexpliquer des informations, et ce que vaut le temps récupéré. Calcul fait dans votre navigateur.">
+<meta property="og:url" content="https://www.eter-sa.com/simulateur">
+<meta property="og:image" content="https://www.eter-sa.com/img/logo-eter-ai.jpg">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="theme-color" content="#1C4094">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Accueil",
+   "item": "https://www.eter-sa.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Simulateur",
+   "item": "https://www.eter-sa.com/simulateur"
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete-in">
+    <a class="logo" href="/"><img src="/img/logo-eter-ai.jpg" width="183" height="120" alt="eter.ai, accueil"></a>
+    <nav class="nav-bureau" aria-label="Navigation principale"><ul>
+<li><a href="/memoire-entreprise">La mémoire de l'entreprise</a></li>
+<li><a href="/audit-transmission">La méthode</a></li>
+<li><a href="/outils">Les outils</a></li>
+<li><a href="/donneurs-ordre">Donneurs d'ordre</a></li>
+<li><a href="/sous-traitants">Sous-traitants</a></li>
+<li><a href="/questions-frequentes">Questions fréquentes</a></li>
+<li><a href="/simulateur" aria-current="page">Simulateur</a></li>
+<li><a href="/a-propos">À propos</a></li>
+    </ul></nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Navigation principale (mobile)"><ul>
+<li><a href="/memoire-entreprise">La mémoire de l'entreprise</a></li>
+<li><a href="/audit-transmission">La méthode</a></li>
+<li><a href="/outils">Les outils</a></li>
+<li><a href="/donneurs-ordre">Donneurs d'ordre</a></li>
+<li><a href="/sous-traitants">Sous-traitants</a></li>
+<li><a href="/questions-frequentes">Questions fréquentes</a></li>
+<li><a href="/simulateur" aria-current="page">Simulateur</a></li>
+<li><a href="/a-propos">À propos</a></li>
+      </ul></nav>
+    </details>
+    <a class="bouton bouton-petit" href="/contact">Nous contacter</a>
+  </div>
+</header>
+<main id="contenu">
+<section class="conteneur bloc entete-page">
+<h1>Simulateur : combien vous coûte l'information qui se perd ?</h1>
+<p class="chapo">Entrez vos propres chiffres. Le simulateur estime le temps que vos équipes passent à chercher ou à réexpliquer des informations, et ce que vaut la part que vous pensez récupérer.</p>
+</section>
+<section class="conteneur bloc sim">
+<form id="simulateur" class="formulaire sim-form" novalidate>
+<label for="sim-n">Collaborateurs concernés</label><span class="aide">Les personnes qui cherchent des informations ou qui réexpliquent des consignes.</span><input id="sim-n" name="n" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 10">
+<label for="sim-h">Heures perdues par semaine et par personne</label><span class="aide">Temps passé à chercher une information déjà transmise, ou à la réexpliquer.</span><input id="sim-h" name="h" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 2">
+<label for="sim-t">Coût horaire chargé d'un collaborateur (€)</label><input id="sim-t" name="t" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 45">
+<label for="sim-p">Part de ce temps que vous pensez récupérer (%)</label><span class="aide">Votre propre hypothèse. Commencez prudemment.</span><input id="sim-p" name="p" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 30" max="100">
+<details class="affiner"><summary>Affiner le calcul</summary><div class="affiner-in">
+<label for="sim-s">Semaines travaillées par an</label><span class="aide">Valeur par défaut : 45 semaines. Modifiez-la si besoin.</span><input id="sim-s" name="s" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 45" value="45">
+<label for="sim-c">Changements d'équipe par an</label><span class="aide">Nouveau sous-traitant, nouvelle équipe ou départ d'un collaborateur.</span><input id="sim-c" name="c" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 3">
+<label for="sim-k">Chantiers par affectation</label><span class="aide">Nombre de chantiers concernés à chaque changement.</span><input id="sim-k" name="k" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 5">
+<label for="sim-r">Heures de remise à niveau par chantier</label><span class="aide">Temps pour remettre la nouvelle équipe au courant, études et livrables compris.</span><input id="sim-r" name="r" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 4">
+<label for="sim-v">Prix de vente horaire (€)</label><span class="aide">Si le temps récupéré peut être facturé à vos clients.</span><input id="sim-v" name="v" type="number" min="0" step="any" inputmode="decimal" placeholder="ex. 70">
+</div></details>
+<button class="bouton" type="submit">Calculer</button>
+<p class="petit">Rien n'est envoyé : le calcul se fait dans votre navigateur.</p>
+</form>
+<div class="sim-sortie" aria-live="polite">
+<p id="sim-vide" class="sim-vide">Remplissez les quatre champs pour voir l'estimation. Le volet « Affiner le calcul » ajoute les changements d'équipe et le chiffre d'affaires.</p>
+<div id="sim-resultat" hidden>
+<h2>Votre estimation sur un an</h2>
+<dl class="sim-chiffres">
+<div><dt>Temps perdu aujourd'hui</dt><dd id="r-perdues"></dd><dd class="petit" id="r-detail"></dd></div>
+<div><dt>Temps récupéré, selon votre hypothèse</dt><dd id="r-gagnees"></dd><dd class="petit" id="r-etp"></dd></div>
+<div><dt>Valeur de ce temps, au coût horaire chargé</dt><dd id="r-cout"></dd></div>
+<div id="r-ca-bloc" hidden><dt>Chiffre d'affaires possible, si ce temps est facturé</dt><dd id="r-ca"></dd></div>
+</dl>
+<p class="petit">C'est une estimation faite avec vos chiffres, pas un engagement de résultat. L'audit de départ permet de mesurer ces temps chez vous.</p>
+<a class="bouton" href="/contact">Parler de ces chiffres</a>
+</div>
+</div>
+</section>
+<section class="conteneur bloc">
+<h2>Comment le calcul est fait</h2>
+<ol class="liste">
+<li>Temps de recherche et de réexplication = collaborateurs × heures perdues par semaine × semaines travaillées (45 par défaut).</li>
+<li>Temps de remise à niveau = changements d'équipe par an × chantiers par affectation × heures de remise à niveau par chantier. Compté seulement si vous remplissez ces champs.</li>
+<li>Temps perdu = la somme des deux.</li>
+<li>Temps récupéré = temps perdu × la part que vous pensez récupérer.</li>
+<li>Valeur du temps récupéré = temps récupéré × coût horaire chargé.</li>
+<li>Chiffre d'affaires possible = temps récupéré × prix de vente horaire, seulement si ce temps peut être facturé.</li>
+<li>Équivalent temps plein = temps récupéré ÷ 1 607 heures, la durée légale annuelle en France.</li>
+</ol>
+<p>Les valeurs en grisé dans les champs sont des exemples pour vous guider. Elles ne viennent pas d'un client et ne sont pas utilisées dans le calcul. Seules les 45 semaines travaillées sont pré-remplies, et vous pouvez les changer.</p>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('simulateur'); if(!f) return;
+  var nb=new Intl.NumberFormat('fr-FR',{maximumFractionDigits:0});
+  var eur=new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+  function v(id){var x=parseFloat(String(f.elements[id].value).replace(',','.'));return isNaN(x)||x<0?null:x;}
+  function set(id,t){document.getElementById(id).textContent=t;}
+  function calc(){
+    var n=v('n'),h=v('h'),s=v('s'),c=v('c')||0,k=v('k')||0,r=v('r')||0,p=v('p'),t=v('t'),pv=v('v');
+    var res=document.getElementById('sim-resultat'), vide=document.getElementById('sim-vide');
+    if(n===null||h===null||s===null||p===null||t===null){res.hidden=true;vide.hidden=false;return;}
+    p=Math.min(p,100);
+    var recherche=n*h*s, reprise=c*k*r, perdues=recherche+reprise, gagnees=perdues*p/100;
+    set('r-perdues',nb.format(perdues)+' h');
+    set('r-detail',reprise>0?nb.format(recherche)+' h de recherche et de réexplication, '+nb.format(reprise)+' h de remise à niveau après les changements d\u2019équipe.':'Changements d\u2019équipe non comptés : voir « Affiner le calcul ».');
+    set('r-gagnees',nb.format(gagnees)+' h');
+    set('r-etp',(gagnees/1607).toLocaleString('fr-FR',{maximumFractionDigits:1})+' équivalent temps plein');
+    set('r-cout',eur.format(gagnees*t));
+    var ca=document.getElementById('r-ca-bloc');
+    if(pv){ca.hidden=false;set('r-ca',eur.format(gagnees*pv));}else{ca.hidden=true;}
+    res.hidden=false;vide.hidden=true;
+  }
+  f.addEventListener('input',calc);
+  f.addEventListener('submit',function(e){e.preventDefault();calc();});
+  calc();
+})();
+</script>
+</main>
+<footer class="pied">
+  <div class="conteneur pied-in">
+    <div>
+      <p class="logo-pied">eter<span class="point">.</span><span class="ai">ai</span></p>
+      <p>La mémoire de l'entreprise pour les donneurs d'ordre et les sous-traitants de la fibre et des télécoms.</p>
+      <p>Basé à Chambéry, au service des entreprises de toute la France.</p>
+    </div>
+    <ul class="pied-liens">
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/questions-frequentes">Questions fréquentes</a></li>
+      <li><a href="/mentions-legales">Mentions légales</a></li>
+      <li><a href="/confidentialite">Politique de confidentialité</a></li>
+      <li><a href="https://www.linkedin.com/company/eterai" rel="me">eter.ai sur LinkedIn</a></li>
+    </ul>
+  </div>
+  <p class="conteneur maj">Page mise à jour le <time datetime="2026-12-01">1er décembre 2026</time>.</p>
+</footer>
+</body>
+</html>
