@@ -588,7 +588,6 @@ PAGES["/a-propos"] = page(
 <p>Tout commence par un audit de la façon dont le donneur d'ordre transmet ses informations. Vous décidez avec nous ce qui entre dans l'outil et ce qui n'y entre pas. Les agents ne remplacent pas la vérification humaine sur les points sensibles.</p>
 <h2>Qui est derrière</h2>
 <p>Stéphane Adorjan a passé 13 ans dans les infrastructures télécoms, dont 4 ans en gestion de projets. Il a vécu ce problème sur le déploiement de la fibre. Il est certifié PRINCE2 Foundation. eter.ai est basé à Chambéry et travaille avec des entreprises de toute la France.</p>
-<p>{trou("photo de Stéphane, si vous souhaitez l'afficher")}</p>
 <p>{lien_linkedin(LINKEDIN_PROFIL, "Le profil de Stéphane sur LinkedIn")}</p>
 <h2>Nous contacter</h2>
 <p><a href="/contact">Formulaire de contact</a>, ou {lien_linkedin(LINKEDIN_PAGE, "la page eter.ai sur LinkedIn")}.</p>
