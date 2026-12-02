@@ -682,7 +682,7 @@ SIRET : 832 592 281 00030<br>
 Contact : {contact_editeur()}<a href="/contact">formulaire de contact</a><br>
 Directeur de la publication : Stéphane Adorjan.</p>
 <h2>Hébergeur</h2>
-<p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. <a href="https://vercel.com">vercel.com</a>. {trou("coordonnées à vérifier au moment de la mise en ligne")}</p>
+<p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. <a href="https://vercel.com">vercel.com</a>.</p>
 <h2>Propriété intellectuelle</h2>
 <p>Les textes de ce site appartiennent à eter.ai. Vous pouvez les citer en indiquant la source et un lien vers la page.</p>
 <h2>Données personnelles</h2>
