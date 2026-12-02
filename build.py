@@ -125,8 +125,8 @@ FAQ = [
          "Décidez dès le démarrage où les consignes seront rangées et comment l'équipe les retrouvera. Regardez d'abord comment vous transmettez aujourd'hui : mails, réunions, documents, appels. Choisissez ensuite ce qui doit rester accessible pendant tout le marché. C'est le point de départ de la démarche d'eter.ai : un audit de la façon dont le donneur d'ordre transmet ses informations."),
     ]),
     ("Côté sous-traitant et équipe", [
-        ("Je reprends une affectation de plusieurs chantiers fibre en cours chez un sous-traitant. Comment retrouver les consignes déjà données par l'opérateur sans tout redemander ?",
-         "Demandez d'abord à accéder à ce que l'équipe précédente a reçu : les mails, les comptes rendus de réunion, les documents d'études, les livrables et les documents de chantier. Ces informations ont presque toujours été transmises une première fois. Ce qui manque, c'est un moyen rapide de les retrouver. Quand le donneur d'ordre et le sous-traitant les rendent consultables, une nouvelle équipe de bureau d'études ou de conduite de travaux peut poser sa question et obtenir la réponse sans rappeler l'opérateur."),
+        ("Je reprends une affectation de plusieurs chantiers fibre en cours chez un sous-traitant. Comment retrouver les consignes déjà données par le donneur d'ordre sans tout redemander ?",
+         "Demandez d'abord à accéder à ce que l'équipe précédente a reçu : les mails, les comptes rendus de réunion, les documents d'études, les livrables et les documents de chantier. Ces informations ont presque toujours été transmises une première fois. Ce qui manque, c'est un moyen rapide de les retrouver. Quand le donneur d'ordre et le sous-traitant les rendent consultables, une nouvelle équipe de bureau d'études ou de conduite de travaux peut poser sa question et obtenir la réponse sans rappeler le donneur d'ordre."),
         ("Quel outil utiliser pour garder le savoir d'une équipe projet télécom quand quelqu'un part ?",
          "Choisissez un outil que l'équipe peut interroger en posant une question, pas seulement un espace de rangement de plus. Beaucoup d'équipes ont déjà un SharePoint ou une GED : les informations existent, mais personne ne les retrouve à temps. Plusieurs agents IA rassemblent et trient les mails, les comptes rendus, les documents d'études, les livrables et les documents de chantier. L'équipe interroge ensuite un seul agent dans Microsoft Teams, qui répond directement. Il n'y a rien à apprendre : on lui parle comme à un collègue."),
         ("Comment éviter de redemander les mêmes informations au donneur d'ordre à chaque nouvelle affectation ?",
@@ -307,7 +307,7 @@ PAGES["/"] = page(
 
 <section class="conteneur bloc deux-col">
 <a class="carte-lien" href="/donneurs-ordre"><h2>Vous êtes donneur d'ordre</h2><p>Arrêtez de redonner les mêmes consignes à chaque changement de sous-traitant.</p><span>Voir les réponses →</span></a>
-<a class="carte-lien" href="/sous-traitants"><h2>Vous êtes sous-traitant</h2><p>Retrouvez les consignes déjà données par l'opérateur sans tout redemander.</p><span>Voir les réponses →</span></a>
+<a class="carte-lien" href="/sous-traitants"><h2>Vous êtes sous-traitant</h2><p>Retrouvez les consignes déjà données par le donneur d'ordre sans tout redemander.</p><span>Voir les réponses →</span></a>
 </section>
 
 <section class="conteneur bloc">
@@ -390,7 +390,7 @@ ST = FAQ[1][1]
 PAGES["/sous-traitants"] = page(
     "/sous-traitants",
     "Sous-traitants fibre : retrouver les consignes déjà données | eter.ai",
-    "Vous reprenez une affectation de chantiers fibre en cours ou quelqu'un quitte l'équipe : comment retrouver les consignes de l'opérateur sans tout redemander. Les réponses d'eter.ai.",
+    "Vous reprenez une affectation de chantiers fibre en cours ou quelqu'un quitte l'équipe : comment retrouver les consignes du donneur d'ordre sans tout redemander. Les réponses d'eter.ai.",
     f"""<section class="conteneur bloc entete-page">
 <h1>Sous-traitants : retrouver les consignes déjà données</h1>
 <p class="chapo">Les consignes ont presque toujours été transmises une première fois. Ce qui manque, c'est un moyen rapide de les retrouver.</p>
@@ -761,7 +761,7 @@ Première étape pour tous les clients : un audit de la façon dont le donneur d
 
 - [La mémoire de l'entreprise]({BASE}/memoire-entreprise) : le concept, à quoi elle sert, les quatre mémoires
 - [Donneurs d'ordre]({BASE}/donneurs-ordre) : changement de sous-traitant, erreurs répétées, surcoûts, démarrage d'un marché
-- [Sous-traitants]({BASE}/sous-traitants) : retrouver les consignes déjà données par l'opérateur
+- [Sous-traitants]({BASE}/sous-traitants) : retrouver les consignes déjà données par le donneur d'ordre
 - [La méthode]({BASE}/audit-transmission) : de l'audit de la transmission à une mémoire vérifiée
 - [Les outils]({BASE}/outils) : les agents IA qui rassemblent et trient les informations, et l'agent dans Microsoft Teams
 - [Questions fréquentes]({BASE}/questions-frequentes) : toutes les questions-réponses

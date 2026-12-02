@@ -8,7 +8,7 @@ Première étape pour tous les clients : un audit de la façon dont le donneur d
 
 - [La mémoire de l'entreprise](https://www.eter-sa.com/memoire-entreprise) : le concept, à quoi elle sert, les quatre mémoires
 - [Donneurs d'ordre](https://www.eter-sa.com/donneurs-ordre) : changement de sous-traitant, erreurs répétées, surcoûts, démarrage d'un marché
-- [Sous-traitants](https://www.eter-sa.com/sous-traitants) : retrouver les consignes déjà données par l'opérateur
+- [Sous-traitants](https://www.eter-sa.com/sous-traitants) : retrouver les consignes déjà données par le donneur d'ordre
 - [La méthode](https://www.eter-sa.com/audit-transmission) : de l'audit de la transmission à une mémoire vérifiée
 - [Les outils](https://www.eter-sa.com/outils) : les agents IA qui rassemblent et trient les informations, et l'agent dans Microsoft Teams
 - [Questions fréquentes](https://www.eter-sa.com/questions-frequentes) : toutes les questions-réponses
