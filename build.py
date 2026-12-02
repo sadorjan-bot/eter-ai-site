@@ -462,6 +462,16 @@ PAGES["/outils"] = page(
 </ul>
 </section>
 <section class="conteneur bloc">
+<h2>Le rôle de chaque agent</h2>
+<ul>
+<li><strong>Agent de collecte</strong> : il rassemble les informations que vous avez choisies (mails, comptes rendus, documents d'études, livrables, documents de chantier).</li>
+<li><strong>Agent de tri</strong> : il les classe par affectation et par chantier, les range dans les quatre mémoires et relie chacune à sa source.</li>
+<li><strong>Agent de contrôle</strong> : il repère les doublons, les contradictions et les consignes dépassées, et signale ce qui doit être validé par vos équipes.</li>
+<li><strong>Agent dans Microsoft Teams</strong> : c'est le seul que l'équipe utilise. Il répond aux questions, cite la source de sa réponse et renvoie vers un référent quand une information n'est pas encore validée.</li>
+</ul>
+<p>Le nombre d'agents et leur rôle exact sont ajustés après l'audit, selon votre façon de travailler.</p>
+</section>
+<section class="conteneur bloc">
 <h2>Sur quoi ils s'appuient</h2>
 <p>Uniquement sur les sources que vous avez choisies : mails, comptes rendus de réunion, documents d'études, livrables, documents de chantier et messages.</p>
 <h2>Ce qu'ils ne font pas</h2>
