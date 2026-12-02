@@ -16,7 +16,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public")
 
 # Trous à compléter : remplacez la valeur, relancez build.py.
 LINKEDIN_PAGE = "https://www.linkedin.com/company/eterai"      # adresse de la page LinkedIn eter.ai
-LINKEDIN_PROFIL = "A_COMPLETER"    # adresse du profil LinkedIn de Stéphane
+LINKEDIN_PROFIL = "https://www.linkedin.com/in/st%C3%A9phane-adorjan-85308a6b"    # adresse du profil LinkedIn de Stéphane
 
 
 def trou(texte):
